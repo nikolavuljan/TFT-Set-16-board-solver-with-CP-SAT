@@ -1,0 +1,2880 @@
+{
+  "source": {
+    "dataDragon": {
+      "patch": "16.3.1",
+      "champions": "https://ddragon.leagueoflegends.com/cdn/16.3.1/data/en_US/tft-champion.json",
+      "traits": "https://ddragon.leagueoflegends.com/cdn/16.3.1/data/en_US/tft-trait.json"
+    },
+    "communityDragon": {
+      "tag": "16.3",
+      "used": "tftchampions-teamplanner.json (16.3)",
+      "teamplanner": "https://raw.communitydragon.org/16.3/plugins/rcp-be-lol-game-data/global/default/v1/tftchampions-teamplanner.json",
+      "champions": "https://raw.communitydragon.org/16.3/plugins/rcp-be-lol-game-data/global/default/v1/tftchampions.json"
+    }
+  },
+  "set": 16,
+  "locale": "en_US",
+  "generatedAt": "2026-02-18T15:28:01.474Z",
+  "champions": [
+    {
+      "id": "TFT16_Anivia",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Anivia",
+      "name": "Anivia",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Anivia_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Anivia_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Freljord",
+          "name": "Freljord",
+          "icon": {
+            "full": "Trait_Icon_16_Freljord.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Freljord.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Invoker",
+          "name": "Invoker",
+          "icon": {
+            "full": "Trait_Icon_16_Invoker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Invoker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Blitzcrank",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Blitzcrank",
+      "name": "Blitzcrank",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Blitzcrank_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Blitzcrank_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Zaun",
+          "name": "Zaun",
+          "icon": {
+            "full": "Trait_Icon_16_Zaun.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Zaun.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Juggernaut",
+          "name": "Juggernaut",
+          "icon": {
+            "full": "Trait_Icon_16_Juggernaut.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Juggernaut.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Briar",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Briar",
+      "name": "Briar",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Briar_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Briar_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Noxus",
+          "name": "Noxus",
+          "icon": {
+            "full": "Trait_Icon_16_Noxus.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Noxus.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Slayer",
+          "name": "Slayer",
+          "icon": {
+            "full": "Trait_Icon_16_Slayer.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Slayer.png"
+          }
+        },
+        {
+          "id": "TFT16_Juggernaut",
+          "name": "Juggernaut",
+          "icon": {
+            "full": "Trait_Icon_16_Juggernaut.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Juggernaut.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Caitlyn",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Caitlyn",
+      "name": "Caitlyn",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Caitlyn_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Caitlyn_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Piltover",
+          "name": "Piltover",
+          "icon": {
+            "full": "Trait_Icon_16_Piltover.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Piltover.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Longshot",
+          "name": "Longshot",
+          "icon": {
+            "full": "Trait_Icon_16_Longshot.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Longshot.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Illaoi",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Illaoi",
+      "name": "Illaoi",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Illaoi_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Illaoi_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Bilgewater",
+          "name": "Bilgewater",
+          "icon": {
+            "full": "Trait_Icon_9_Bilgewater.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Bilgewater.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_JarvanIV",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_JarvanIV",
+      "name": "Jarvan IV",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_JarvanIV_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_JarvanIV_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Demacia",
+          "name": "Demacia",
+          "icon": {
+            "full": "Trait_Icon_16_Demacia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Demacia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Jhin",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Jhin",
+      "name": "Jhin",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Jhin_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Jhin_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Gunslinger",
+          "name": "Gunslinger",
+          "icon": {
+            "full": "Trait_Icon_16_Gunslinger.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Gunslinger.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_KogMaw",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_KogMaw",
+      "name": "Kog'Maw",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_KogMaw_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_KogMaw_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Void",
+          "name": "Void",
+          "icon": {
+            "full": "Trait_Icon_16_Void.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Void.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        },
+        {
+          "id": "TFT16_Longshot",
+          "name": "Longshot",
+          "icon": {
+            "full": "Trait_Icon_16_Longshot.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Longshot.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Lulu",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Lulu",
+      "name": "Lulu",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Lulu_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Lulu_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Qiyana",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Qiyana",
+      "name": "Qiyana",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Qiyana_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Qiyana_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Explorer",
+          "name": "Ixtal",
+          "icon": {
+            "full": "Trait_Icon_16_Ixtal.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ixtal.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Slayer",
+          "name": "Slayer",
+          "icon": {
+            "full": "Trait_Icon_16_Slayer.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Slayer.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Rumble",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Rumble",
+      "name": "Rumble",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Rumble_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Rumble_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Shen",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Shen",
+      "name": "Shen",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Shen_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Shen_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Sona",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Sona",
+      "name": "Sona",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Sona_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Sona_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Demacia",
+          "name": "Demacia",
+          "icon": {
+            "full": "Trait_Icon_16_Demacia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Demacia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Invoker",
+          "name": "Invoker",
+          "icon": {
+            "full": "Trait_Icon_16_Invoker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Invoker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Viego",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Viego",
+      "name": "Viego",
+      "cost": 1,
+      "icon": {
+        "full": "TFT16_Viego_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Viego_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_ShadowIsles",
+          "name": "Shadow Isles",
+          "icon": {
+            "full": "Trait_Icon_16_ShadowIsles.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_ShadowIsles.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Rapidfire",
+          "name": "Quickstriker",
+          "icon": {
+            "full": "Trait_Icon_16_Quickstriker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Quickstriker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Aphelios",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Aphelios",
+      "name": "Aphelios",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Aphelios_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Aphelios_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Targon",
+          "name": "Targon",
+          "icon": {
+            "full": "Trait_Icon_16_Targon.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Targon.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Ashe",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Ashe",
+      "name": "Ashe",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Ashe_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Ashe_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Freljord",
+          "name": "Freljord",
+          "icon": {
+            "full": "Trait_Icon_16_Freljord.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Freljord.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Rapidfire",
+          "name": "Quickstriker",
+          "icon": {
+            "full": "Trait_Icon_16_Quickstriker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Quickstriker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Bard",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Bard",
+      "name": "Bard ",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Bard_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Bard_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Caretaker",
+          "name": "Caretaker",
+          "icon": {
+            "full": "Trait_Icon_16_Caretaker.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Caretaker.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_ChoGath",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_ChoGath",
+      "name": "Cho'Gath",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_ChoGath_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_ChoGath_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Void",
+          "name": "Void",
+          "icon": {
+            "full": "Trait_Icon_16_Void.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Void.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Juggernaut",
+          "name": "Juggernaut",
+          "icon": {
+            "full": "Trait_Icon_16_Juggernaut.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Juggernaut.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Ekko",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Ekko",
+      "name": "Ekko",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Ekko_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Ekko_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Zaun",
+          "name": "Zaun",
+          "icon": {
+            "full": "Trait_Icon_16_Zaun.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Zaun.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Magus",
+          "name": "Disruptor",
+          "icon": {
+            "full": "Trait_Icon_16_Disruptor.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Disruptor.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Graves",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Graves",
+      "name": "Graves ",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Graves_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Graves_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Bilgewater",
+          "name": "Bilgewater",
+          "icon": {
+            "full": "Trait_Icon_9_Bilgewater.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Bilgewater.png"
+          }
+        },
+        {
+          "id": "TFT16_Gunslinger",
+          "name": "Gunslinger",
+          "icon": {
+            "full": "Trait_Icon_16_Gunslinger.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Gunslinger.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Neeko",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Neeko",
+      "name": "Neeko",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Neeko_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Neeko_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Explorer",
+          "name": "Ixtal",
+          "icon": {
+            "full": "Trait_Icon_16_Ixtal.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ixtal.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Orianna",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Orianna",
+      "name": "Orianna ",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Orianna_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Orianna_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Piltover",
+          "name": "Piltover",
+          "icon": {
+            "full": "Trait_Icon_16_Piltover.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Piltover.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Invoker",
+          "name": "Invoker",
+          "icon": {
+            "full": "Trait_Icon_16_Invoker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Invoker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Poppy",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Poppy",
+      "name": "Poppy ",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Poppy_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Poppy_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Demacia",
+          "name": "Demacia",
+          "icon": {
+            "full": "Trait_Icon_16_Demacia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Demacia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Juggernaut",
+          "name": "Juggernaut",
+          "icon": {
+            "full": "Trait_Icon_16_Juggernaut.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Juggernaut.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_RekSai",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_RekSai",
+      "name": "Rek'Sai",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_RekSai_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_RekSai_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Void",
+          "name": "Void",
+          "icon": {
+            "full": "Trait_Icon_16_Void.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Void.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Vanquisher",
+          "name": "Vanquisher",
+          "icon": {
+            "full": "Trait_Icon_16_Vanquisher.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Vanquisher.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Sion",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Sion",
+      "name": "Sion",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Sion_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Sion_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Noxus",
+          "name": "Noxus",
+          "icon": {
+            "full": "Trait_Icon_16_Noxus.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Noxus.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Teemo",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Teemo",
+      "name": "Teemo",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Teemo_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Teemo_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Longshot",
+          "name": "Longshot",
+          "icon": {
+            "full": "Trait_Icon_16_Longshot.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Longshot.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Tristana",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Tristana",
+      "name": "Tristana",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Tristana_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Tristana_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Gunslinger",
+          "name": "Gunslinger",
+          "icon": {
+            "full": "Trait_Icon_16_Gunslinger.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Gunslinger.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Tryndamere",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Tryndamere",
+      "name": "Tryndamere ",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Tryndamere_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Tryndamere_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Freljord",
+          "name": "Freljord",
+          "icon": {
+            "full": "Trait_Icon_16_Freljord.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Freljord.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Slayer",
+          "name": "Slayer",
+          "icon": {
+            "full": "Trait_Icon_16_Slayer.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Slayer.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_TwistedFate",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_TwistedFate",
+      "name": "Twisted Fate",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_TwistedFate_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_TwistedFate_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Bilgewater",
+          "name": "Bilgewater",
+          "icon": {
+            "full": "Trait_Icon_9_Bilgewater.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Bilgewater.png"
+          }
+        },
+        {
+          "id": "TFT16_Rapidfire",
+          "name": "Quickstriker",
+          "icon": {
+            "full": "Trait_Icon_16_Quickstriker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Quickstriker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Vi",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Vi",
+      "name": "Vi",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Vi_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Vi_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Piltover",
+          "name": "Piltover",
+          "icon": {
+            "full": "Trait_Icon_16_Piltover.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Piltover.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Zaun",
+          "name": "Zaun",
+          "icon": {
+            "full": "Trait_Icon_16_Zaun.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Zaun.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_XinZhao",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_XinZhao",
+      "name": "Xin Zhao",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_XinZhao_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_XinZhao_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Demacia",
+          "name": "Demacia",
+          "icon": {
+            "full": "Trait_Icon_16_Demacia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Demacia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Warden",
+          "name": "Warden",
+          "icon": {
+            "full": "Trait_Icon_16_Warden.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Warden.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Yasuo",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Yasuo",
+      "name": "Yasuo",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Yasuo_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Yasuo_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Slayer",
+          "name": "Slayer",
+          "icon": {
+            "full": "Trait_Icon_16_Slayer.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Slayer.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Yorick",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Yorick",
+      "name": "Yorick ",
+      "cost": 2,
+      "icon": {
+        "full": "TFT16_Yorick_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Yorick_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_ShadowIsles",
+          "name": "Shadow Isles",
+          "icon": {
+            "full": "Trait_Icon_16_ShadowIsles.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_ShadowIsles.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Warden",
+          "name": "Warden",
+          "icon": {
+            "full": "Trait_Icon_16_Warden.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Warden.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Ahri",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Ahri",
+      "name": "Ahri",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Ahri_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Ahri_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Darius",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Darius",
+      "name": "Darius",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Darius_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Darius_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Noxus",
+          "name": "Noxus",
+          "icon": {
+            "full": "Trait_Icon_16_Noxus.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Noxus.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_DrMundo",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_DrMundo",
+      "name": "Dr. Mundo",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_DrMundo_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_DrMundo_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Zaun",
+          "name": "Zaun",
+          "icon": {
+            "full": "Trait_Icon_16_Zaun.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Zaun.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Draven",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Draven",
+      "name": "Draven",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Draven_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Draven_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Noxus",
+          "name": "Noxus",
+          "icon": {
+            "full": "Trait_Icon_16_Noxus.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Noxus.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Rapidfire",
+          "name": "Quickstriker",
+          "icon": {
+            "full": "Trait_Icon_16_Quickstriker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Quickstriker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Gangplank",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Gangplank",
+      "name": "Gangplank",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Gangplank_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Gangplank_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Bilgewater",
+          "name": "Bilgewater",
+          "icon": {
+            "full": "Trait_Icon_9_Bilgewater.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Bilgewater.png"
+          }
+        },
+        {
+          "id": "TFT16_Slayer",
+          "name": "Slayer",
+          "icon": {
+            "full": "Trait_Icon_16_Slayer.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Slayer.png"
+          }
+        },
+        {
+          "id": "TFT16_Vanquisher",
+          "name": "Vanquisher",
+          "icon": {
+            "full": "Trait_Icon_16_Vanquisher.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Vanquisher.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Gwen",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Gwen",
+      "name": "Gwen ",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Gwen_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Gwen_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_ShadowIsles",
+          "name": "Shadow Isles",
+          "icon": {
+            "full": "Trait_Icon_16_ShadowIsles.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_ShadowIsles.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Magus",
+          "name": "Disruptor",
+          "icon": {
+            "full": "Trait_Icon_16_Disruptor.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Disruptor.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Jinx",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Jinx",
+      "name": "Jinx",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Jinx_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Jinx_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Zaun",
+          "name": "Zaun",
+          "icon": {
+            "full": "Trait_Icon_16_Zaun.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Zaun.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Gunslinger",
+          "name": "Gunslinger",
+          "icon": {
+            "full": "Trait_Icon_16_Gunslinger.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Gunslinger.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Kennen",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Kennen",
+      "name": "Kennen ",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Kennen_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Kennen_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Kobuko",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Kobuko",
+      "name": "Kobuko & Yuumi",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Kobuko_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Kobuko_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Invoker",
+          "name": "Invoker",
+          "icon": {
+            "full": "Trait_Icon_16_Invoker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Invoker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Leblanc",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Leblanc",
+      "name": "LeBlanc ",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Leblanc_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Leblanc_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Noxus",
+          "name": "Noxus",
+          "icon": {
+            "full": "Trait_Icon_16_Noxus.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Noxus.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Invoker",
+          "name": "Invoker",
+          "icon": {
+            "full": "Trait_Icon_16_Invoker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Invoker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Leona",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Leona",
+      "name": "Leona",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Leona_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Leona_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Targon",
+          "name": "Targon",
+          "icon": {
+            "full": "Trait_Icon_16_Targon.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Targon.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Loris",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Loris",
+      "name": "Loris",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Loris_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Loris_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Piltover",
+          "name": "Piltover",
+          "icon": {
+            "full": "Trait_Icon_16_Piltover.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Piltover.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Warden",
+          "name": "Warden",
+          "icon": {
+            "full": "Trait_Icon_16_Warden.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Warden.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Malzahar",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Malzahar",
+      "name": "Malzahar",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Malzahar_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Malzahar_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Void",
+          "name": "Void",
+          "icon": {
+            "full": "Trait_Icon_16_Void.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Void.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Magus",
+          "name": "Disruptor",
+          "icon": {
+            "full": "Trait_Icon_16_Disruptor.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Disruptor.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Milio",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Milio",
+      "name": "Milio",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Milio_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Milio_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Explorer",
+          "name": "Ixtal",
+          "icon": {
+            "full": "Trait_Icon_16_Ixtal.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ixtal.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Invoker",
+          "name": "Invoker",
+          "icon": {
+            "full": "Trait_Icon_16_Invoker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Invoker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Nautilus",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Nautilus",
+      "name": "Nautilus",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Nautilus_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Nautilus_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Bilgewater",
+          "name": "Bilgewater",
+          "icon": {
+            "full": "Trait_Icon_9_Bilgewater.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Bilgewater.png"
+          }
+        },
+        {
+          "id": "TFT16_Juggernaut",
+          "name": "Juggernaut",
+          "icon": {
+            "full": "Trait_Icon_16_Juggernaut.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Juggernaut.png"
+          }
+        },
+        {
+          "id": "TFT16_Warden",
+          "name": "Warden",
+          "icon": {
+            "full": "Trait_Icon_16_Warden.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Warden.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Sejuani",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Sejuani",
+      "name": "Sejuani",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Sejuani_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Sejuani_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Freljord",
+          "name": "Freljord",
+          "icon": {
+            "full": "Trait_Icon_16_Freljord.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Freljord.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Vayne",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Vayne",
+      "name": "Vayne",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Vayne_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Vayne_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Demacia",
+          "name": "Demacia",
+          "icon": {
+            "full": "Trait_Icon_16_Demacia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Demacia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Longshot",
+          "name": "Longshot",
+          "icon": {
+            "full": "Trait_Icon_16_Longshot.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Longshot.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Zoe",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Zoe",
+      "name": "Zoe",
+      "cost": 3,
+      "icon": {
+        "full": "TFT16_Zoe_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Zoe_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Targon",
+          "name": "Targon",
+          "icon": {
+            "full": "Trait_Icon_16_Targon.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Targon.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Ambessa",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Ambessa",
+      "name": "Ambessa",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Ambessa_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Ambessa_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Noxus",
+          "name": "Noxus",
+          "icon": {
+            "full": "Trait_Icon_16_Noxus.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Noxus.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Vanquisher",
+          "name": "Vanquisher",
+          "icon": {
+            "full": "Trait_Icon_16_Vanquisher.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Vanquisher.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_BelVeth",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_BelVeth",
+      "name": "Bel'Veth",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_BelVeth_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_BelVeth_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Void",
+          "name": "Void",
+          "icon": {
+            "full": "Trait_Icon_16_Void.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Void.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Slayer",
+          "name": "Slayer",
+          "icon": {
+            "full": "Trait_Icon_16_Slayer.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Slayer.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Braum",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Braum",
+      "name": "Braum",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Braum_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Braum_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Freljord",
+          "name": "Freljord",
+          "icon": {
+            "full": "Trait_Icon_16_Freljord.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Freljord.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Warden",
+          "name": "Warden",
+          "icon": {
+            "full": "Trait_Icon_16_Warden.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Warden.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Diana",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Diana",
+      "name": "Diana ",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Diana_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Diana_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Targon",
+          "name": "Targon",
+          "icon": {
+            "full": "Trait_Icon_16_Targon.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Targon.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Fizz",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Fizz",
+      "name": "Fizz",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Fizz_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Fizz_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Bilgewater",
+          "name": "Bilgewater",
+          "icon": {
+            "full": "Trait_Icon_9_Bilgewater.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Bilgewater.png"
+          }
+        },
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Garen",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Garen",
+      "name": "Garen",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Garen_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Garen_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Demacia",
+          "name": "Demacia",
+          "icon": {
+            "full": "Trait_Icon_16_Demacia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Demacia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Kaisa",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Kaisa",
+      "name": "Kai'Sa ",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Kaisa_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Kaisa_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_KaisaUnique",
+          "name": "Assimilator",
+          "icon": {
+            "full": "Trait_Icon_16_Assimilator.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Assimilator.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Void",
+          "name": "Void",
+          "icon": {
+            "full": "Trait_Icon_16_Void.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Void.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Longshot",
+          "name": "Longshot",
+          "icon": {
+            "full": "Trait_Icon_16_Longshot.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Longshot.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Kalista",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Kalista",
+      "name": "Kalista ",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Kalista_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Kalista_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_ShadowIsles",
+          "name": "Shadow Isles",
+          "icon": {
+            "full": "Trait_Icon_16_ShadowIsles.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_ShadowIsles.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Vanquisher",
+          "name": "Vanquisher",
+          "icon": {
+            "full": "Trait_Icon_16_Vanquisher.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Vanquisher.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Lissandra",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Lissandra",
+      "name": "Lissandra",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Lissandra_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Lissandra_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Freljord",
+          "name": "Freljord",
+          "icon": {
+            "full": "Trait_Icon_16_Freljord.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Freljord.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Invoker",
+          "name": "Invoker",
+          "icon": {
+            "full": "Trait_Icon_16_Invoker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Invoker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Lux",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Lux",
+      "name": "Lux",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Lux_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Lux_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Demacia",
+          "name": "Demacia",
+          "icon": {
+            "full": "Trait_Icon_16_Demacia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Demacia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_MissFortune",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_MissFortune",
+      "name": "Miss Fortune",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_MissFortune_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_MissFortune_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Bilgewater",
+          "name": "Bilgewater",
+          "icon": {
+            "full": "Trait_Icon_9_Bilgewater.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Bilgewater.png"
+          }
+        },
+        {
+          "id": "TFT16_Gunslinger",
+          "name": "Gunslinger",
+          "icon": {
+            "full": "Trait_Icon_16_Gunslinger.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Gunslinger.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Nasus",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Nasus",
+      "name": "Nasus ",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Nasus_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Nasus_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Shurima",
+          "name": "Shurima",
+          "icon": {
+            "full": "Trait_Icon_16_Shurima.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Shurima.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Nidalee",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Nidalee",
+      "name": "Nidalee ",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Nidalee_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Nidalee_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Explorer",
+          "name": "Ixtal",
+          "icon": {
+            "full": "Trait_Icon_16_Ixtal.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ixtal.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Huntress",
+          "name": "Huntress",
+          "icon": {
+            "full": "Trait_Icon_16_Huntress.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Huntress.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Renekton",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Renekton",
+      "name": "Renekton ",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Renekton_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Renekton_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Shurima",
+          "name": "Shurima",
+          "icon": {
+            "full": "Trait_Icon_16_Shurima.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Shurima.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_RiftHerald",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_RiftHerald",
+      "name": "Rift Herald ",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_RiftHerald_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_RiftHerald_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Void",
+          "name": "Void",
+          "icon": {
+            "full": "Trait_Icon_16_Void.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Void.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Seraphine",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Seraphine",
+      "name": "Seraphine",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Seraphine_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Seraphine_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Piltover",
+          "name": "Piltover",
+          "icon": {
+            "full": "Trait_Icon_16_Piltover.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Piltover.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Magus",
+          "name": "Disruptor",
+          "icon": {
+            "full": "Trait_Icon_16_Disruptor.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Disruptor.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Singed",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Singed",
+      "name": "Singed",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Singed_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Singed_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Zaun",
+          "name": "Zaun",
+          "icon": {
+            "full": "Trait_Icon_16_Zaun.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Zaun.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Juggernaut",
+          "name": "Juggernaut",
+          "icon": {
+            "full": "Trait_Icon_16_Juggernaut.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Juggernaut.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Skarner",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Skarner",
+      "name": "Skarner ",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Skarner_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Skarner_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Explorer",
+          "name": "Ixtal",
+          "icon": {
+            "full": "Trait_Icon_16_Ixtal.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ixtal.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Swain",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Swain",
+      "name": "Swain",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Swain_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Swain_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Noxus",
+          "name": "Noxus",
+          "icon": {
+            "full": "Trait_Icon_16_Noxus.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Noxus.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        },
+        {
+          "id": "TFT16_Juggernaut",
+          "name": "Juggernaut",
+          "icon": {
+            "full": "Trait_Icon_16_Juggernaut.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Juggernaut.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Taric",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Taric",
+      "name": "Taric",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Taric_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Taric_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Targon",
+          "name": "Targon",
+          "icon": {
+            "full": "Trait_Icon_16_Targon.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Targon.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Veigar",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Veigar",
+      "name": "Veigar",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Veigar_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Veigar_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Warwick",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Warwick",
+      "name": "Warwick",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Warwick_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Warwick_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Zaun",
+          "name": "Zaun",
+          "icon": {
+            "full": "Trait_Icon_16_Zaun.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Zaun.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Rapidfire",
+          "name": "Quickstriker",
+          "icon": {
+            "full": "Trait_Icon_16_Quickstriker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Quickstriker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Wukong",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Wukong",
+      "name": "Wukong",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Wukong_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Wukong_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Yone",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Yone",
+      "name": "Yone",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Yone_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Yone_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Slayer",
+          "name": "Slayer",
+          "icon": {
+            "full": "Trait_Icon_16_Slayer.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Slayer.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Yunara",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Yunara",
+      "name": "Yunara",
+      "cost": 4,
+      "icon": {
+        "full": "TFT16_Yunara_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Yunara_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Rapidfire",
+          "name": "Quickstriker",
+          "icon": {
+            "full": "Trait_Icon_16_Quickstriker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Quickstriker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Aatrox",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Aatrox",
+      "name": "Aatrox ",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Aatrox_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Aatrox_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_DarkinWeapon",
+          "name": "Darkin",
+          "icon": {
+            "full": "Trait_Icon_16_Darkin.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Darkin.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_AatroxUnique",
+          "name": "World Ender",
+          "icon": {
+            "full": "Trait_Icon_9_Darkin.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Darkin.png"
+          }
+        },
+        {
+          "id": "TFT16_Slayer",
+          "name": "Slayer",
+          "icon": {
+            "full": "Trait_Icon_16_Slayer.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Slayer.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Annie",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Annie",
+      "name": "Annie",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Annie_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Annie_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_DarkChild",
+          "name": "Dark Child",
+          "icon": {
+            "full": "Trait_Icon_16_DarkChild.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_DarkChild.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_AurelionSol",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_AurelionSol",
+      "name": "Aurelion Sol",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_AurelionSol_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_AurelionSol_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_AurelionSolUnique",
+          "name": "Star Forger",
+          "icon": {
+            "full": "Trait_Icon_16_StarForger.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_StarForger.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Targon",
+          "name": "Targon",
+          "icon": {
+            "full": "Trait_Icon_16_Targon.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Targon.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Azir",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Azir",
+      "name": "Azir",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Azir_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Azir_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Shurima",
+          "name": "Shurima",
+          "icon": {
+            "full": "Trait_Icon_16_Shurima.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Shurima.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Emperor",
+          "name": "Emperor",
+          "icon": {
+            "full": "Trait_Icon_16_Emperor.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Emperor.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Magus",
+          "name": "Disruptor",
+          "icon": {
+            "full": "Trait_Icon_16_Disruptor.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Disruptor.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_BaronNashor",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_BaronNashor",
+      "name": "Baron Nashor",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_BaronNashor_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_BaronNashor_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Void",
+          "name": "Void",
+          "icon": {
+            "full": "Trait_Icon_16_Void.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Void.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_BaronUnique",
+          "name": "Riftscourge",
+          "icon": {
+            "full": "Trait_Icon_16_Riftscourge.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Riftscourge.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Brock",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Brock",
+      "name": "Brock",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Brock_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Brock_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Explorer",
+          "name": "Ixtal",
+          "icon": {
+            "full": "Trait_Icon_16_Ixtal.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ixtal.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Fiddlesticks",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Fiddlesticks",
+      "name": "Fiddlesticks",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Fiddlesticks_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Fiddlesticks_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Harvester",
+          "name": "Harvester",
+          "icon": {
+            "full": "Trait_Icon_16_Harvester.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Harvester.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Vanquisher",
+          "name": "Vanquisher",
+          "icon": {
+            "full": "Trait_Icon_16_Vanquisher.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Vanquisher.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Galio",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Galio",
+      "name": "Galio",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Galio_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Galio_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Demacia",
+          "name": "Demacia",
+          "icon": {
+            "full": "Trait_Icon_16_Demacia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Demacia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Heroic",
+          "name": "Heroic",
+          "icon": {
+            "full": "Trait_Icon_16_Heroic.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Heroic.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Kindred",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Kindred",
+      "name": "Kindred",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Kindred_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Kindred_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_KindredUnique",
+          "name": "Eternal",
+          "icon": {
+            "full": "Trait_Icon_5_Eternal.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_5_Eternal.png"
+          }
+        },
+        {
+          "id": "TFT16_Rapidfire",
+          "name": "Quickstriker",
+          "icon": {
+            "full": "Trait_Icon_16_Quickstriker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Quickstriker.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Lucian",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Lucian",
+      "name": "Lucian & Senna",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Lucian_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Lucian_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Soulbound",
+          "name": "Soulbound",
+          "icon": {
+            "full": "Trait_Icon_16_Soulbound.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Soulbound.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Gunslinger",
+          "name": "Gunslinger",
+          "icon": {
+            "full": "Trait_Icon_16_Gunslinger.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Gunslinger.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Mel",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Mel",
+      "name": "Mel ",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Mel_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Mel_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Noxus",
+          "name": "Noxus",
+          "icon": {
+            "full": "Trait_Icon_16_Noxus.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Noxus.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Magus",
+          "name": "Disruptor",
+          "icon": {
+            "full": "Trait_Icon_16_Disruptor.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Disruptor.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Ornn",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Ornn",
+      "name": "Ornn",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Ornn_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Ornn_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Blacksmith",
+          "name": "Blacksmith",
+          "icon": {
+            "full": "Trait_Icon_16_Blacksmith.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Blacksmith.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Warden",
+          "name": "Warden",
+          "icon": {
+            "full": "Trait_Icon_16_Warden.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Warden.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Ryze",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Ryze",
+      "name": "Ryze ",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Ryze_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Ryze_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_RuneMage",
+          "name": "Rune Mage",
+          "icon": {
+            "full": "Trait_Icon_16_RuneMage.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_RuneMage.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Sett",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Sett",
+      "name": "Sett",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Sett_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Sett_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Ionia",
+          "name": "Ionia",
+          "icon": {
+            "full": "Trait_Icon_16_Ionia.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Ionia.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_TheBoss",
+          "name": "The Boss",
+          "icon": {
+            "full": "Trait_Icon_4_Theboss.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_4_Theboss.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Shyvana",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Shyvana",
+      "name": "Shyvana",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Shyvana_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Shyvana_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_ShyvanaUnique",
+          "name": "Dragonborn",
+          "icon": {
+            "full": "Trait_Icon_16_Dragonborn.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Dragonborn.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Juggernaut",
+          "name": "Juggernaut",
+          "icon": {
+            "full": "Trait_Icon_16_Juggernaut.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Juggernaut.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Sylas",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Sylas",
+      "name": "Sylas ",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Sylas_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Sylas_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_SylasTrait",
+          "name": "Chainbreaker",
+          "icon": {
+            "full": "Trait_Icon_16_Chainbreaker.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Chainbreaker.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Sorcerer",
+          "name": "Arcanist",
+          "icon": {
+            "full": "Trait_Icon_6_Arcanist.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_6_Arcanist.png"
+          }
+        },
+        {
+          "id": "TFT16_Defender",
+          "name": "Defender",
+          "icon": {
+            "full": "Trait_Icon_16_Defender.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Defender.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_THex",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_THex",
+      "name": "T-Hex",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_THex.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_THex.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_HexMech",
+          "name": "HexMech",
+          "icon": {
+            "full": "Trait_Icon_16_Hexmech.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Hexmech.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Piltover",
+          "name": "Piltover",
+          "icon": {
+            "full": "Trait_Icon_16_Piltover.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Piltover.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Gunslinger",
+          "name": "Gunslinger",
+          "icon": {
+            "full": "Trait_Icon_16_Gunslinger.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Gunslinger.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_TahmKench",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_TahmKench",
+      "name": "Tahm Kench",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_TahmKench_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_TahmKench_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Bilgewater",
+          "name": "Bilgewater",
+          "icon": {
+            "full": "Trait_Icon_9_Bilgewater.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_9_Bilgewater.png"
+          }
+        },
+        {
+          "id": "TFT16_Glutton",
+          "name": "Glutton",
+          "icon": {
+            "full": "Trait_Icon_16_Glutton.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Glutton.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Thresh",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Thresh",
+      "name": "Thresh ",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Thresh_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Thresh_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_ShadowIsles",
+          "name": "Shadow Isles",
+          "icon": {
+            "full": "Trait_Icon_16_ShadowIsles.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_ShadowIsles.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Warden",
+          "name": "Warden",
+          "icon": {
+            "full": "Trait_Icon_16_Warden.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Warden.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Volibear",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Volibear",
+      "name": "Volibear ",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Volibear_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Volibear_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Freljord",
+          "name": "Freljord",
+          "icon": {
+            "full": "Trait_Icon_16_Freljord.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Freljord.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Brawler",
+          "name": "Bruiser",
+          "icon": {
+            "full": "Trait_Icon_16_Bruiser.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Bruiser.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Xerath",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Xerath",
+      "name": "Xerath ",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Xerath_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Xerath_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Shurima",
+          "name": "Shurima",
+          "icon": {
+            "full": "Trait_Icon_16_Shurima.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Shurima.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_XerathUnique",
+          "name": "Ascendant",
+          "icon": {
+            "full": "Trait_Icon_12_Ascendant.TFT_Set12.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_12_Ascendant.TFT_Set12.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Zaahen",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Zaahen",
+      "name": "Zaahen",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Zaahen_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Zaahen_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_DarkinWeapon",
+          "name": "Darkin",
+          "icon": {
+            "full": "Trait_Icon_16_Darkin.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Darkin.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_ZaahenTrait",
+          "name": "Immortal",
+          "icon": {
+            "full": "Trait_Icon_16_Immortal.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Immortal.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Ziggs",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Ziggs",
+      "name": "Ziggs ",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Ziggs_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Ziggs_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Zaun",
+          "name": "Zaun",
+          "icon": {
+            "full": "Trait_Icon_16_Zaun.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Zaun.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Yordle",
+          "name": "Yordle",
+          "icon": {
+            "full": "Trait_Icon_16_Yordle.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Yordle.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Longshot",
+          "name": "Longshot",
+          "icon": {
+            "full": "Trait_Icon_16_Longshot.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Longshot.TFT_Set16.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TFT16_Zilean",
+      "ddKey": "Maps/Shipping/Map22/Sets/TFTSet16/Shop/TFT16_Zilean",
+      "name": "Zilean",
+      "cost": 5,
+      "icon": {
+        "full": "TFT16_Zilean_splash_centered_0.TFT_Set16.png",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-champion/TFT16_Zilean_splash_centered_0.TFT_Set16.png"
+      },
+      "traits": [
+        {
+          "id": "TFT16_Chronokeeper",
+          "name": "Chronokeeper",
+          "icon": {
+            "full": "Trait_Icon_16_Chronokeeper.TFT_Set16.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Chronokeeper.TFT_Set16.png"
+          }
+        },
+        {
+          "id": "TFT16_Invoker",
+          "name": "Invoker",
+          "icon": {
+            "full": "Trait_Icon_16_Invoker.png",
+            "url": "https://ddragon.leagueoflegends.com/cdn/16.3.1/img/tft-trait/Trait_Icon_16_Invoker.png"
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": {
+    "missingTraitsForChampions": [],
+    "unresolvedTraitTokens": []
+  }
+}

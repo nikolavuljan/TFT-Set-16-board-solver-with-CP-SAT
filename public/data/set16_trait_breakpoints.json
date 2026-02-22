@@ -1,0 +1,235 @@
+{
+  "TFT16_AatroxUnique": [
+    1
+  ],
+  "TFT16_AurelionSolUnique": [
+    1
+  ],
+  "TFT16_BaronUnique": [
+    1
+  ],
+  "TFT16_Bilgewater": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "TFT16_Blacksmith": [
+    1
+  ],
+  "TFT16_Blademaster": [
+    2,
+    3,
+    4
+  ],
+  "TFT16_Brawler": [
+    2,
+    4,
+    6
+  ],
+  "TFT16_Caretaker": [
+    1
+  ],
+  "TFT16_Chronokeeper": [
+    1
+  ],
+  "TFT16_DarkChild": [
+    1
+  ],
+  "TFT16_DarkinWeapon": [
+    1,
+    2,
+    3
+  ],
+  "TFT16_Defender": [
+    2,
+    4,
+    6
+  ],
+  "TFT16_Demacia": [
+    3,
+    5,
+    7,
+    11
+  ],
+  "TFT16_Emperor": [
+    1
+  ],
+  "TFT16_Explorer": [
+    3,
+    5,
+    7
+  ],
+  "TFT16_Freljord": [
+    3,
+    5,
+    7
+  ],
+  "TFT16_Glutton": [
+    1
+  ],
+  "TFT16_Gunslinger": [
+    2,
+    4
+  ],
+  "TFT16_Harvester": [
+    1
+  ],
+  "TFT16_Heroic": [
+    1
+  ],
+  "TFT16_HexMech": [
+    1
+  ],
+  "TFT16_Huntress": [
+    1
+  ],
+  "TFT16_Invoker": [
+    2,
+    4
+  ],
+  "TFT16_Ionia": [
+    3,
+    5,
+    7
+  ],
+  "TFT16_Juggernaut": [
+    2,
+    4,
+    6
+  ],
+  "TFT16_KaisaUnique": [
+    1
+  ],
+  "TFT16_KindredUnique": [
+    1
+  ],
+  "TFT16_Longshot": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "TFT16_Lunari": [
+    1
+  ],
+  "TFT16_Magus": [
+    2,
+    4
+  ],
+  "TFT16_Noxus": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "TFT16_Piltover": [
+    2,
+    4,
+    6
+  ],
+  "TFT16_Rapidfire": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "TFT16_RuneMage": [
+    1
+  ],
+  "TFT16_ShadowIsles": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "TFT16_Shurima": [
+    2,
+    3,
+    4
+  ],
+  "TFT16_ShyvanaUnique": [
+    1
+  ],
+  "TFT16_Slayer": [
+    2,
+    4,
+    6
+  ],
+  "TFT16_Sorcerer": [
+    2,
+    4,
+    6
+  ],
+  "TFT16_Soulbound": [
+    1
+  ],
+  "TFT16_SylasTrait": [
+    1
+  ],
+  "TFT16_Targon": [
+    1
+  ],
+  "TFT16_Teamup_AmbessaKindred": [
+    2
+  ],
+  "TFT16_Teamup_EkkoZilean": [
+    1,
+    2
+  ],
+  "TFT16_Teamup_JarvanShyvana": [
+    2
+  ],
+  "TFT16_Teamup_LucianVayne": [
+    2
+  ],
+  "TFT16_Teamup_SeraphineSona": [
+    2
+  ],
+  "TFT16_Teamup_SingedTeemo": [
+    2
+  ],
+  "TFT16_Teamup_SpinToWin": [
+    1,
+    4,
+    6
+  ],
+  "TFT16_TheBoss": [
+    1
+  ],
+  "TFT16_Vanquisher": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "TFT16_Void": [
+    2,
+    4,
+    6,
+    9
+  ],
+  "TFT16_Warden": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "TFT16_XerathUnique": [
+    1
+  ],
+  "TFT16_Yordle": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "TFT16_ZaahenTrait": [
+    1
+  ],
+  "TFT16_Zaun": [
+    3,
+    5,
+    7
+  ]
+}

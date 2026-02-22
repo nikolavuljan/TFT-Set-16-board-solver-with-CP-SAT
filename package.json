@@ -1,0 +1,12 @@
+{
+  "name": "tft-set-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node build-data.mjs --set 16 --locale en_US --out public/data/set16.json",
+    "serve": "npx http-server public -p 5173",
+    "serve:debug": "npx http-server public -p 5173 -c-1 --cors",
+    "serve:cp": "node server.mjs",
+    "cp:deps": "python3 -m pip install --user ortools"
+  }
+}

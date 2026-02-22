@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TFT Set 16 World Runes/Bronze for life solver</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-bg"></div>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">TFT Set 16</p>
+          <h1>World Runes/Bronze for Life Solver</h1>
+        </div>
+        <div class="hero-controls">
+          <div class="segmented" id="modePicker" role="tablist" aria-label="Scenario">
+            <button type="button" data-mode="ryze" class="active">Ryze Board</button>
+            <button type="button" data-mode="bronze">Bronze for Life</button>
+          </div>
+          <label>
+            Level
+            <select id="levelSelect"></select>
+          </label>
+          <label>
+            Sort Results
+            <select id="sortSelect">
+              <option value="costAsc">Lowest cost first</option>
+              <option value="costDesc">Highest cost first</option>
+              <option value="ryzePriority" selected>Ryze: origins -> classes -> total traits -> cost</option>
+            </select>
+          </label>
+          <label>
+            <span>Solver</span>
+            <span style="display:inline-flex; align-items:center; gap:6px; color:#cde2ff;">
+              <input id="guaranteeToggle" type="checkbox" />
+              CP-SAT mode
+            </span>
+          </label>
+        </div>
+      </header>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Emblems</h2>
+          <p>Left click +1, right click -1.</p>
+        </div>
+        <div class="split-traits">
+          <div class="trait-col">
+            <h3>Origins</h3>
+            <div id="emblemOriginList" class="chip-grid"></div>
+          </div>
+          <div class="trait-col">
+            <h3>Classes</h3>
+            <div id="emblemClassList" class="chip-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Required Traits</h2>
+          <p>Toggle traits that must be active in the final board.</p>
+        </div>
+        <div class="split-traits">
+          <div class="trait-col">
+            <h3>Origins</h3>
+            <div id="requiredOriginList" class="chip-grid"></div>
+          </div>
+          <div class="trait-col">
+            <h3>Classes</h3>
+            <div id="requiredClassList" class="chip-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Units</h2>
+          <p>Click to cycle required/disabled.</p>
+        </div>
+        <div class="unit-filter-row">
+          <input id="unitSearch" type="search" placeholder="Filter units..." />
+          <div id="unitCostButtons" class="cost-filter-buttons" aria-label="Filter units by cost">
+            <button type="button" data-cost="1">1</button>
+            <button type="button" data-cost="2">2</button>
+            <button type="button" data-cost="3">3</button>
+            <button type="button" data-cost="4">4</button>
+            <button type="button" data-cost="5">5</button>
+          </div>
+        </div>
+        <div id="unitList" class="unit-grid"></div>
+      </section>
+
+      <section class="panel result-panel">
+        <div class="panel-head">
+          <h2>Recommendations</h2>
+          <p id="statusText">Loading data...</p>
+        </div>
+        <details id="debugPanel" class="debug-panel">
+          <summary>Debug logs</summary>
+          <pre id="debugLog"></pre>
+        </details>
+        <div id="resultList" class="result-list"></div>
+      </section>
+    </main>
+
+    <template id="resultTemplate">
+      <article class="result-card">
+        <header>
+          <div class="result-title"></div>
+          <div class="score-pill"></div>
+        </header>
+        <div class="meta-row">
+          <span class="meta-item total-cost"></span>
+          <span class="meta-item active-origins"></span>
+          <span class="meta-item active-traits"></span>
+        </div>
+        <div class="unit-row"></div>
+        <div class="trait-row origins-row"></div>
+        <div class="trait-row classes-row"></div>
+      </article>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
